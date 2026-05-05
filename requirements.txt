@@ -1,0 +1,16 @@
+# requirements.txt — Sippi Story System
+
+# AI & Speech
+google-generativeai>=0.5.0
+edge-tts>=6.1.9
+faster-whisper>=1.0.0
+
+# Hardware / GPIO
+RPi.GPIO>=0.7.1
+smbus2>=0.4.2
+
+# Audio
+pyaudio>=0.2.13
+
+# Utilities
+asyncio
